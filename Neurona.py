@@ -14,9 +14,9 @@ x1 = float(input("¿El pronóstico dice que va a llover? (0 = no, 1 = sí): "))
 #estado del cielo
 x2 = float(input("¿Qué tan nublado está el cielo? (0 = despejado, 1 = muy nublado): "))
 
-w1 = 0.9   
-w2 = 0.5   
-bias = -0.4 
+w1 = 0.5  
+w2 = 0.9   
+bias = -1 
 
 resultado = neurona_paraguas(x1, x2, w1, w2, bias)
 

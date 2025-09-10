@@ -1,0 +1,15 @@
+1 - Con pronostico = 0 y nubes = 1, la respuesta de la neurona es 0.525
+por lo que la neurona toma la decision de llevar el paraguas.
+
+2 - Con pronostico = 1 y Nubes = 0, la respuesta de la neurona es 0.622
+por lo que la decision que toma es llevar el paraguas.
+
+3 - 
+a) Con el sesgo = 1 la respuestas de la neurona son mayores a 0.8 indicando 
+que hay que llevar paraguas.
+
+b) Con el sesgo = -1 solo lleva paraguas cuando las dos entradas son iguales a 1,
+sino no lo lleva.
+
+4 - Cuando es mas importante si esta nublado o no, la neurona solamente indica que hay
+que llevar paragua cuando las entradas son 1 - 1, sino indica que no hay que llevar paraguas.
