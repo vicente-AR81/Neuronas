@@ -1,0 +1,20 @@
+1 - La neurona recomienda tomar gaseosa (0.679)
+
+2 - Con frio y mucha sed la neurona recomienda tomar gaseosa (0.599)
+
+3 - Con bias -1 la neurona recomienda:
+    - Calor y mitadSed = 0.562 (Comprar gaseosa)
+    - Frio y Sed = 0.475 (No comprar gaseosa)
+
+    Con bias +0.5 la neurona recomienda:
+    - Calor y mitadSed = 0.852 (Comprar gaseosa)
+    - Frio y Sed = 0.802 (Comprar gaseosa)
+
+4 - Cambiando los valores de los pesos la neurona en un dia caluroso, pero sin sed
+    recomienda comprar gaseosa (0.668).
+
+5 - 
+a) La entrada que conviene priorizar en este caso es la sed, sino sucede lo de la 
+actividad 4 (recomienda tomar gaseosa anque no tengamos sed).
+b) Si, mientras mantengamos los pesos y bias en valores reales, pero en principio si
+ya que si tenemos sed y hace calor compramos algo para tomar.

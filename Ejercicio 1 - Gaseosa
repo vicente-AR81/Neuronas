@@ -1,0 +1,27 @@
+import math
+
+def sigmoid(x):
+    return 1 / (1 + math.exp(-x))
+
+def neurona_gaseosa(x1, x2, w1, w2, bias):
+    z = (x1 * w1) + (x2 * w2) + bias
+    salida = sigmoid(z)
+    return salida
+
+print("¿Decidimos si comprar una gaseosa fría?")
+
+x1 = float(input("Temperatura ambiente (0 = frío, 1 = caluroso): "))
+x2 = float(input("Nivel de sed (0 = nada, 1 = mucha sed): "))
+
+w1 = 1.2   # Importancia del calor
+w2 = 0.4   # Importancia de la sed
+bias = -0.5
+
+resultado = neurona_gaseosa(x1, x2, w1, w2, bias)
+
+print("\nProbabilidad de comprar gaseosa:", round(resultado, 3))
+
+if resultado > 0.5:
+    print("➡ Decisión: Comprar gaseosa")
+else:
+    print("➡ Decisión: No comprar gaseosa")
