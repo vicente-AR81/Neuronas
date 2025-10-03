@@ -1,0 +1,23 @@
+1- Con Luz Verde y un trafico medio la neurona decide cruzar la calle (0,634) 
+
+2- Con el semaforo en rojo, pero sin trafico la neurona toma la decision
+de no cruzar(0,475), esto es logico, ya que en teoria tiene que respetar las reglas
+aunque pueda cruzar.
+
+3- Con bias = -0,2
+a) Luz verde(1) y trafico medio(0.5) la neurona decide cruzar la calle (0,76) 
+b) Luz Roja(0) y trafico (1) la neurona decide cruzar la calle (0,622) 
+Aumenta el valor, por lo que es mas propensa a cruzar la calle.
+
+Con bias = -1.2
+a) Luz verde(1) y trafico medio(0.5) la neurona decide cruzar la calle (0,537) 
+b) Luz Roja(0) y trafico (1) la neurona decide cruzar la calle (0,378)
+La neurona se vuelve mas precavida 
+
+4- Modificando los pesos y colocando el semaforo en rojo y sin trafico la neurona 
+decide cruzar la calle (0.599) ya que le da mas importancia al nivel de trafico.
+
+5- 
+a) En este problema en mi opinion la entrada que deberia tener mas importante es el trafico
+b) Si, la neurona original se parece mas a una persona calmada y precavida, y la segunda
+con pesos invertidos, la neurona actua como una persona mas temeraria.
